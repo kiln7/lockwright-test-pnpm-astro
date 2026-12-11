@@ -1,7 +1,7 @@
 {
   "name": "@astrojs/vite-plugin-astro",
   "description": "Vite plugin for the Astro component language.",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "type": "module",
   "author": "withastro",
   "license": "MIT",
@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "astro-scripts": "workspace:*",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "keywords": [
     "astro",
