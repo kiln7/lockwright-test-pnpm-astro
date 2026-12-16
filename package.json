@@ -64,7 +64,8 @@
   "pnpm": {
     "overrides": {
       "picomatch@<4": "^2.3.2",
-      "vite@^7": "^7.3.2"
+      "vite@^7": "^7.3.2",
+      "fast-xml-parser@>=5.0.0 <5.12.1": "^5.12.1"
     }
   },
   "devDependencies": {
@@ -89,5 +90,10 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.56.1",
     "valibot": "^1.2.0"
+  },
+  "//lockwright": {
+    "pnpm.overrides": {
+      "fast-xml-parser@>=5.0.0 <5.12.1": "lockwright: GHSA-37qj-frw5-hhjh, GHSA-474x-hrwr-fgx4, GHSA-7cfw-w2rf-f3jc, GHSA-8gc5-j5rx-235r, GHSA-fj3w-jwp8-x2g3, GHSA-gh4j-gqv2-49f6, GHSA-jmr7-xgp7-cmfj, GHSA-jp2q-39xq-3w4g, GHSA-m7jm-9gc2-mpf2"
+    }
   }
 }
