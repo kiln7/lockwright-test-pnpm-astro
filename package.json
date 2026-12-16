@@ -64,7 +64,8 @@
   "pnpm": {
     "overrides": {
       "picomatch@<4": "^2.3.2",
-      "vite@^7": "^7.3.2"
+      "vite@^7": "^7.3.2",
+      "hono@>=4.0.0 <4.13.16": "^4.13.16"
     }
   },
   "devDependencies": {
@@ -89,5 +90,10 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.56.1",
     "valibot": "^1.2.0"
+  },
+  "//lockwright": {
+    "pnpm.overrides": {
+      "hono@>=4.0.0 <4.13.16": "lockwright: GHSA-2gcr-mfcq-wcc3, GHSA-3gg2-335m-rxc6, GHSA-3hrh-pfw6-9m5x, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v, GHSA-4m76-xfj5-7975, GHSA-54fx-42gc-7vw4, GHSA-5r4p-p66f-jhc7, GHSA-79qm-7rj5-m7r9, GHSA-88fw-hqm2-52qc, GHSA-8j4g-w8fx-2239, GHSA-crvj-82cr-hjcx, GHSA-f23p-vx2j-j53r, GHSA-f577-qrjj-4474, GHSA-g6gw-c38x-mqfc, GHSA-gqvv-2mrq-wpjv, GHSA-h7mg-cq63-vhpq, GHSA-hm8q-7f3q-5f36, GHSA-hvrm-45r6-mjfj, GHSA-hxh3-vqpv-xpqv, GHSA-j6c9-x7qj-28xf, GHSA-p77w-8qqv-26rm, GHSA-qp7p-654g-cw7p, GHSA-rv63-4mwf-qqc2, GHSA-w62v-xxxg-mg59, GHSA-wgpf-jwqj-8h8p, GHSA-wwfh-h76j-fc44, GHSA-xgm2-5f3f-mvvc, GHSA-xrhx-7g5j-rcj5"
+    }
   }
 }
