@@ -7,6 +7,7 @@ settings:
 overrides:
   picomatch@<4: ^2.3.2
   vite@^7: ^7.3.2
+  seroval@>=1.0.0 <1.6.8: ^1.6.8
 
 patchedDependencies:
   '@changesets/get-github-info@0.7.0':
@@ -15409,11 +15410,11 @@ packages:
     resolution: {integrity: sha512-EAHqADIQondwRZIdeW2I636zgsODzoBDwb3PT/+7TLDWyw1Dy/Xv7iGUIEXXav7usHDE9HVhOU61irI3EnyyHA==}
     engines: {node: '>=10'}
     peerDependencies:
-      seroval: ^1.0
+      seroval: ^1.6.8
 
-  seroval@1.5.0:
-    resolution: {integrity: sha512-OE4cvmJ1uSPrKorFIH9/w/Qwuvi/IMcGbv5RKgcJ/zjA/IohDLU6SVaxFN9FwajbP7nsX0dQqMDes1whk3y+yw==}
-    engines: {node: '>=10'}
+  seroval@1.9.3:
+    resolution: {integrity: sha512-m7QUncaWmhcYUdvla2I4v0jFtFe5FyFYNCtoprXpfL4fPG4Ic/cchbW0S0PITKLjSJndRXQJjfK9CVWim/MiVg==}
+    engines: {node: '>=20'}
 
   serve-static@2.2.1:
     resolution: {integrity: sha512-xRXBn0pPqQTVQiC8wyQrKs2MOlX24zQ0POGaj0kultvoOCstBQM5yvOhAVSUwOMjQtTvsPWoNCHfPGwaaQJhTw==}
@@ -26653,11 +26654,11 @@ snapshots:
     dependencies:
       randombytes: 2.1.0
 
-  seroval-plugins@1.5.0(seroval@1.5.0):
+  seroval-plugins@1.5.0(seroval@1.9.3):
     dependencies:
-      seroval: 1.5.0
+      seroval: 1.9.3
 
-  seroval@1.5.0: {}
+  seroval@1.9.3: {}
 
   serve-static@2.2.1:
     dependencies:
@@ -26852,8 +26853,8 @@ snapshots:
   solid-js@1.9.11:
     dependencies:
       csstype: 3.2.3
-      seroval: 1.5.0
-      seroval-plugins: 1.5.0(seroval@1.5.0)
+      seroval: 1.9.3
+      seroval-plugins: 1.5.0(seroval@1.9.3)
 
   solid-refresh@0.6.3(solid-js@1.9.11):
     dependencies:
