@@ -35,6 +35,8 @@ overrides:
   # incompatible with the one the extension passes to the `activate*` helpers.
   '@volar/vscode>vscode-languageclient': '^12.0.0'
   'docs>@lunariajs/core': 'https://pkg.pr.new/lunariajs/lunaria/@lunariajs/core@502ada46073a7f0b003949d78870cefb9290a54f'
+  'glob@>=13.0.0 <14.0.0': '^15.0.14' # lockwright: GHSA-ph72-6qx5-m2gq, GHSA-qxr8-q827-836c, GHSA-w4g8-mp59-hhc3
+  'glob@>=14.0.0 <15.0.0': '^15.0.14' # lockwright: GHSA-ph72-6qx5-m2gq, GHSA-qxr8-q827-836c, GHSA-w4g8-mp59-hhc3
 
 # Wait until three days after release to install new versions of packages
 minimumReleaseAge: 4320
